@@ -3,7 +3,7 @@ package org.firstinspires.ftc.teamcode;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 
-@TeleOp(name = "Walking Ferdinand")
+@TeleOp(name = "Walking Ferdinand - Outreach")
 public class WalkingFerdinand extends LinearOpMode {
  
     @Override
